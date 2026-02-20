@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>StreamFlix</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <h1 class="logo">StreamFlix</h1>
+        <ul class="nav-links">
+            <li>Home</li>
+            <li>TV Shows</li>
+            <li>Movies</li>
+            <li>My List</li>
+        </ul>
+    </nav>
+</header>
+
+<!-- HERO SECTION -->
+<section class="hero">
+    <video autoplay muted loop playsinline class="bg-video">
+        <source src="Stranger Things 1 Recap _ Netflix.mp4" type="video/mp4">
+    </video>
+
+    <div class="hero-content">
+        <h2>Stranger Things</h2>
+        <p>mysterious disappearance of Will Byers in Hawkins, Indiana, and the emergence of a girl with psychokinetic powers, Eleven, as the town uncovers a terrifying interdimensional threat.</p>
+        <button>▶ Play</button>
+    </div>
+</section>
+
+
+<!-- MOVIE ROW 1 -->
+<section class="movie-section">
+    <h3>Trending Now</h3>
+    <div class="movie-row">
+
+        <div class="movie-card" onclick="openModal()">
+            <img src="John Wick.jpg" alt="Movie">
+            <div class="overlay">
+                <h4>Action Movie</h4>
+            </div>
+        </div>
+
+        <div class="movie-card">
+            <img src="New Trailer and Poster for THE RIP, Starring Ben Affleck and Matt Damon.jpg" alt="Movie">
+            <div class="overlay">
+                <h4>Thriller</h4>
+            </div>
+        </div>
+
+        <div class="movie-card">
+            <img src="Breaking Bad.jpg" alt="Movie">
+            <div class="overlay">
+                <h4>Drama</h4>
+            </div>
+        </div>
+
+        <div class="movie-card">
+            <img src="the conjuring last rites.jpg" alt="Movie">
+            <div class="overlay">
+                <h4>Horror</h4>
+            </div>
+        </div>
+
+        <div class="movie-card">
+            <img src="La la land.jpg" alt="Movie">
+            <div class="overlay">
+                <h4>Romance</h4>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- MOVIE ROW 2 -->
+<section class="movie-section">
+    <h3>Popular Series</h3>
+    <div class="movie-row">
+        <div class="movie-card">
+            <img src="Wednesday Series Official Poster Netflix.jpg" alt="movie">
+            <div class="overlay">
+                <h4>wednesday (2022)</h4>
+            </div>
+        </div>
+        <div class="movie-card">
+            <img src="Prime Video's Hit Series The Summer I Turned Pretty Continues to Dominate the Charts Ahead of Finale Movie.jpg" alt="movie">
+            <div class="overlay">
+                <h4>The Summer I Turned Pretty (2022)</h4>
+            </div>
+        </div>
+        <div class="movie-card">
+            <img src="Nick at Nite Friends Fan Hub.jpg" alt="movie">
+            <div class="overlay">
+                <h4>FRIENDS (1994)</h4>
+            </div>
+        </div>
+        <div class="movie-card">
+            <img src="Money Heist (La Casa de Papel).jpg" alt="movie">
+            <div class="overlay">
+                <h4>Money Heist (2017)</h4>
+            </div>
+        </div>
+        <div class="movie-card">
+            <img src="لعبة الحبار 2 او Squid game 2.jpg" alt="movie">
+            <div class="overlay">
+                <h4>Squid game (2021)</h4>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 StreamFlix. All Rights Reserved.</p>
+</footer>
+<div class="modal" id="movieModal">
+    <div class="modal-content">
+        <span class="close-btn" onclick="closeModal()">×</span>
+        <img src="John Wick.jpg" alt="Movie">
+        <h2>Action Movie</h2>
+        <p>An exciting action-packed adventure with thrilling moments.</p>
+    </div>
+</div>
+
+</body>
+</html>
